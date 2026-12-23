@@ -1,0 +1,10 @@
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+
+# Java
+*.class
+*.log
